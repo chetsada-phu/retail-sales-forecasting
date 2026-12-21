@@ -6,8 +6,6 @@ A 90-day sales forecasting study using the Kaggle [Store Item Demand Forecasting
 ## Read the notebook
 [Retail_Sales_Forecasting.ipynb](Retail_Sales_Forecasting.ipynb)
 
-This is my portfolio adaptation of an earlier technical assessment. It retains the model implementations, references, and evaluation caveats. It is not an official GoSoft project or endorsement.
-
 ## Run on Kaggle
 1. Create a notebook attached to the competition data and import this notebook.
 2. Run the setup cell if required, then Run All / Save & Run All.
